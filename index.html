@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎂 Happy Birthday Ishika! 🎂</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #fce4ec, #f8e8d4, #fdf2f8, #fce4ec);
+    background-size: 400% 400%;
+    animation: bgShift 10s ease infinite;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  @keyframes bgShift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+
+  .container {
+    text-align: center;
+    z-index: 10;
+    padding: 20px;
+  }
+
+  .cake {
+    font-size: clamp(4rem, 12vw, 8rem);
+    animation: popIn 0.6s 0.3s cubic-bezier(0.68, -0.55, 0.27, 1.55) both, bounce 2s ease-in-out infinite 1.5s;
+    margin: 10px 0;
+  }
+
+  h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(2.2rem, 7vw, 4.5rem);
+    background: linear-gradient(90deg, #e91e63, #f06292, #e91e63);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 3s linear infinite, popIn 0.8s cubic-bezier(0.68, -0.55, 0.27, 1.55) both;
+    filter: drop-shadow(0 0 15px rgba(233, 30, 99, 0.25));
+  }
+
+  .name {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(2.8rem, 9vw, 5.5rem);
+    background: linear-gradient(90deg, #d4145a, #f06292, #ff80ab, #f06292, #d4145a);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 3s linear infinite, popIn 0.9s 0.2s cubic-bezier(0.68, -0.55, 0.27, 1.55) both;
+    filter: drop-shadow(0 0 20px rgba(212, 20, 90, 0.3));
+    margin-top: -5px;
+  }
+
+  @keyframes shimmer {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 300% 50%; }
+  }
+
+  @keyframes popIn {
+    0% { transform: scale(0) rotate(-10deg); opacity: 0; }
+    100% { transform: scale(1) rotate(0deg); opacity: 1; }
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+
+  .message {
+    font-size: clamp(1rem, 3vw, 1.3rem);
+    color: #5d4037;
+    margin-top: 20px;
+    max-width: 520px;
+    line-height: 1.8;
+    animation: fadeUp 1s 0.8s ease both;
+    background: rgba(255,255,255,0.55);
+    backdrop-filter: blur(12px);
+    border-radius: 24px;
+    padding: 28px 32px;
+    border: 1px solid rgba(233, 30, 99, 0.15);
+    box-shadow: 0 8px 32px rgba(233, 30, 99, 0.1);
+  }
+
+  @keyframes fadeUp {
+    0% { transform: translateY(30px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+
+  .message p { margin-bottom: 10px; }
+  .message .highlight {
+    color: #c2185b;
+    font-weight: 600;
+    font-size: 1.1em;
+  }
+
+  .confetti-piece {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    top: -20px;
+    animation: confettiFall linear infinite;
+    z-index: 5;
+  }
+
+  @keyframes confettiFall {
+    0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+    80% { opacity: 1; }
+    100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+  }
+
+  .sparkle {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    animation: sparkle 1.5s ease-in-out infinite;
+    z-index: 3;
+  }
+
+  @keyframes sparkle {
+    0%, 100% { opacity: 0; transform: scale(0); }
+    50% { opacity: 1; transform: scale(1); }
+  }
+
+  .btn {
+    margin-top: 25px;
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #e91e63, #f06292);
+    color: #fff;
+    cursor: pointer;
+    animation: fadeUp 1s 1.2s ease both;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 20px rgba(233, 30, 99, 0.35);
+  }
+
+  .btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 30px rgba(233, 30, 99, 0.5);
+  }
+
+  .balloon {
+    position: fixed;
+    bottom: -80px;
+    font-size: 3rem;
+    animation: floatUp linear infinite;
+    z-index: 2;
+  }
+
+  @keyframes floatUp {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-120vh) rotate(20deg); opacity: 0; }
+  }
+
+  .heart {
+    position: fixed;
+    font-size: 1.4rem;
+    animation: floatUp linear infinite;
+    z-index: 2;
+    opacity: 0.5;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="cake">🎂</div>
+  <h1>Happy Birthday</h1>
+  <div class="name">Ishika! 🎀</div>
+  <div class="message">
+    <p class="highlight">🎉 Wishing You the Most Magical Day! 🎉</p>
+    <p>May your day be filled with love, laughter, and all the beautiful things you deserve.</p>
+    <p>Here's to another amazing year of joy, adventures, and wonderful memories! 🥳✨</p>
+    <p class="highlight">You're truly special — never forget that! 💖</p>
+  </div>
+  <button class="btn" onclick="burstConfetti()">🎊 Celebrate! 🎊</button>
+</div>
+
+<script>
+  const colors = ['#f8bbd0','#f48fb1','#f06292','#e91e63','#ff80ab','#fce4ec','#d4a373','#ffccd5','#ff99ac'];
+  const balloons = ['🎈','🩷','🎈','🩷','🎀'];
+
+  function createConfetti() {
+    for (let i = 0; i < 40; i++) {
+      const el = document.createElement('div');
+      el.className = 'confetti-piece';
+      const color = colors[Math.floor(Math.random() * colors.length)];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.background = color;
+      el.style.animationDuration = (Math.random() * 3 + 3) + 's';
+      el.style.animationDelay = Math.random() * 5 + 's';
+      el.style.borderRadius = Math.random() > 0.5 ? '50%' : '3px';
+      document.body.appendChild(el);
+    }
+  }
+
+  function createSparkles() {
+    for (let i = 0; i < 25; i++) {
+      const s = document.createElement('div');
+      s.className = 'sparkle';
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.top = Math.random() * 100 + 'vh';
+      s.style.animationDelay = Math.random() * 3 + 's';
+      s.style.background = colors[Math.floor(Math.random() * colors.length)];
+      document.body.appendChild(s);
+    }
+  }
+
+  function createFloatingElements() {
+    setInterval(() => {
+      const el = document.createElement('div');
+      if (Math.random() > 0.4) {
+        el.className = 'balloon';
+        el.textContent = balloons[Math.floor(Math.random() * balloons.length)];
+      } else {
+        el.className = 'heart';
+        el.textContent = '💗';
+      }
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.animationDuration = (Math.random() * 4 + 5) + 's';
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 9000);
+    }, 1200);
+  }
+
+  function burstConfetti() {
+    for (let i = 0; i < 60; i++) {
+      const el = document.createElement('div');
+      el.className = 'confetti-piece';
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.background = colors[Math.floor(Math.random() * colors.length)];
+      el.style.animationDuration = (Math.random() * 2 + 2) + 's';
+      el.style.animationDelay = Math.random() * 0.5 + 's';
+      el.style.borderRadius = Math.random() > 0.5 ? '50%' : '3px';
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 4000);
+    }
+  }
+
+  createConfetti();
+  createSparkles();
+  createFloatingElements();
+</script>
+
+</body>
+</html>
